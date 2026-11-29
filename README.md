@@ -1,7 +1,7 @@
 # ffmpeg-skill 中文增强版
 
 > 基于 [kajisho5/ffmpeg-skill](https://github.com/kajisho5/ffmpeg-skill)（MIT 协议）二次整理。
-> 原作者 kajisho5，版权归原作者所有。本版本做了：中文文档、Windows 一键安装、七平台批量导出。
+> 原作者 kajisho5，版权归原作者所有。本版本做了：中文文档、Windows 一键安装、九平台批量导出。
 > 遵循 MIT 协议，保留原始 LICENSE。Modified by 米白.
 
 **一句话说明它是什么**：这不是一个软件，是一本"写给 AI 的视频剪辑说明书"。你用大白话提需求，AI（Claude Code / Cursor / WorkBuddy 等）读这本说明书后，自动敲 FFmpeg 命令帮你剪视频。你从头到尾不用碰代码。
